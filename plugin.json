@@ -1,0 +1,18 @@
+{
+  "name": "Glimmerz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Glrz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/glimmerz-arm32.so",
+  "file64": "VST/glimmerz-arm64.so",
+  "description": "Scanning-wave synthesizer in the manner of the late-1990s knob synths. A wave here is a row of sixteen frames, and everything can move the place where it is read: envelopes, LFO, noise, the wheel, your hand. Two layers of two scanning oscillators, each layer with its own resonant filter, three envelopes, LFO and noise generator; five live macros, a 32-pattern arpeggiator, an insert effect and a reverb. Eight notes, 56 programs.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

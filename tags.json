@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "glimmerz",
+  "kind": "instrument",
+  "style": "polysynth",
+  "family": "Synth",
+  "tags": [
+    "wavetable",
+    "digital",
+    "polyphonic",
+    "pads",
+    "arpeggiator",
+    "ambient",
+    "vintage"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}
